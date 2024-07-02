@@ -5,7 +5,14 @@
   - Concurrent 패키지
     - 스레드 풀을 만들어 스레드를 관리한다.
     - 스레드를 만들어 놓고 가져다 쓰기만 하면 되므로 스레드 생성, 제거 비용이 들지 않음
- 
+  - 자바의 스레드 모델
+    - 자바는 os thread와 platform thread(java에서 만든 스레드)가 일대일로 매칭된다. 
+    - 이는 os가 thread를 스케쥴링 하기 때문에 효율이 낮다.
+      - os 스레드는 스레드 생성 유지 비용이 비싸기 때문에 효율이 좋지 않음
+      - 컨텍스트 스위칭 비용이 비싸다.
+  - virtual thread
+    - JVM위에서 스케쥴링 되는 경량화 스레드를 말함.
+    - Virtual Thread는 flatform thread 안에서 컨텍스트 스위칭 하므로 매우 빠르다. 
 - BufferedInputStream
   - InputStream은 보통 1Byte씩 읽는다.
   - 이런 과정이 반복되면 많은 오버헤드가 발생할 수 있다.
