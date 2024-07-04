@@ -125,3 +125,12 @@ dos.writeBytes("Content-Type: " + mimeType + "\r\n");
 - Http의 `Accept` 와 `Content-Type`에 대해 공부하는 시간이 되었다.
 - 확장자와 MimeType을 매핑하는 기능을 구현하며 다른 분들과 다른 방식의 구현을 보고 어떤 장단점이 있을지 고민해보는 계기가 되었다.
 - `HashMap` 과 `EnumMap` 를 비교해보는 시간을 가질 수 있었다.
+
+
+## GET으로 회원가입
+
+- Request 생성자안에 복잡한 로직을 넣지 말자
+- unit test는 자세하게 작성하자
+- 회원 가입 로직 작성 시 302 HttpCode 반환
+- redirect 반환 시 location 헤더 추가 필요
+
