@@ -134,3 +134,16 @@ dos.writeBytes("Content-Type: " + mimeType + "\r\n");
 - 회원 가입 로직 작성 시 302 HttpCode 반환
 - redirect 반환 시 location 헤더 추가 필요
 
+## 피드백
+- 커밋 메시지는 정확하고 상세하게 작성하자
+- 변수 이름은 다른 사람이 잘 읽을 수 있게 정하자.
+- .gitignore 작성하자.
+  - .idea, gradle/wrapper와 같은 파일은 git에서 관리할 필요 없다.
+- `System.out.println`을 코드안에 넣지 말자.
+- HTTP 표준 문서(RFC)를 잘 살펴보자. 
+  - Header는 항상 공백을 포함하지 않는다.
+  - ": " 아닌 ":"으로도 response는 잘 작동한다.
+- unit test는 예외 상황을 최대한 처리할 수 있도록 견고하게 작성해라
+- String이 아닌 상수를 사용해서 작성하자. 사람은 완벽하지 않다.
+- logger를 사용할 때 해당 클래스를 헷갈리지 말자. 
+
